@@ -1,0 +1,44 @@
+﻿# Qt Creator user-specific settings
+*.pro.user
+*.pro.user.*
+*.creator.user
+
+# Build directories and generated build files
+build/
+debug/
+release/
+*-build-*/
+Makefile
+Makefile.Debug
+Makefile.Release
+.qmake.stash
+
+# Qt-generated sources
+ui_*.h
+moc_*.cpp
+moc_*.h
+qrc_*.cpp
+
+# Object files and binaries
+*.o
+*.obj
+*.exe
+*.dll
+*.so
+*.dylib
+*.a
+*.lib
+
+# IDE / tooling caches
+.qtc_clangd/
+.vscode/
+.idea/
+.vs/
+CMakeFiles/
+CMakeCache.txt
+compile_commands.json
+
+# OS noise
+.DS_Store
+Thumbs.db
+Desktop.ini
